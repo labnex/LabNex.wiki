@@ -9,5 +9,5 @@ For better app compatibility, we suggest to use/install GitLab 16.6.
 ### I want to help translate it to my language.
 That's great to hear. We use [Crowdin](https://crowdin.com/project/labnex/) for translation.
 
-## I have problem using LabNex.
+### I have problem using LabNex.
 Please go through the issues (open and closed) and see if someone already had a similar issue like you and have a possible solution or workaround. If no one has opened an issue for it, please report it to debug the issue.
