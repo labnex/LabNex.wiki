@@ -7,3 +7,5 @@ Welcome to the LabNex wiki!
 [Contributing](https://github.com/labnex/LabNex/wiki/Contributing)
 
 [Languages / Translation](https://github.com/labnex/LabNex/wiki/Languages)
+
+[FAQ](https://github.com/labnex/LabNex/wiki/FAQ)
