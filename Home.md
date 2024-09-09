@@ -11,3 +11,5 @@ Welcome to the LabNex wiki!
 [Languages / Translation](https://github.com/labnex/LabNex/wiki/Languages)
 
 [FAQ](https://github.com/labnex/LabNex/wiki/FAQ)
+
+[Open source libraries](https://github.com/labnex/LabNex/wiki/Open-source-libraries)
