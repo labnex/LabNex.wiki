@@ -1,5 +1,11 @@
 ## FAQ
 
+### What is LabNex?
+LabNex is an Android app designed for GitLab, enabling you to manage your projects effortlessly while on the go, ensuring productivity even when you're away from your desk.
+
+### Is it free and open-source?
+Yes, the source code is available <a href="https://github.com/labnex/LabNex" target="_blank" class="text-orange-500">here</a>. To support ongoing development, the Play Store version is paid, but you can download the app for free from F-Droid or as an APK.
+
 ### I want to try the latest build(APK) from main branch.
 Sure, you can download the source code and compile it on your system. If that's not the case, you can request an APK.
 
@@ -11,3 +17,6 @@ That's great to hear. We use [Crowdin](https://crowdin.com/project/labnex/) for 
 
 ### I have problem using LabNex.
 Please go through the issues (open and closed) and see if someone already had a similar issue like you and have a possible solution or workaround. If no one has opened an issue for it, please report it to debug the issue.
+
+### How can I support the app?
+To support the app, you can purchase the <a href="https://play.google.com/store/apps/details?id=com.labnex.app.premium" target="_blank" class="text-orange-500">Play Store version</a>, become a <a href="https://crowdin.com/project/labnex" target="_blank" class="text-orange-500">Patron</a>, or contribute through <a href="https://crowdin.com/project/labnex" target="_blank" class="text-orange-500">Buy Me a Coffee</a>.
