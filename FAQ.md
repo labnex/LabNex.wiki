@@ -23,3 +23,6 @@ Please go through the issues (open and closed) and see if someone already had a 
 
 ### How can I support the app?
 To support the app, you can purchase the <a href="https://play.google.com/store/apps/details?id=com.labnex.app.premium" target="_blank" class="text-orange-500">Play Store version</a>, become a <a href="https://crowdin.com/project/labnex" target="_blank" class="text-orange-500">Patron</a>, or contribute through <a href="https://crowdin.com/project/labnex" target="_blank" class="text-orange-500">Buy Me a Coffee</a>.
+
+### A general question: Is there a possibility of moving to GitLab at some point?
+Maybe, but this hasn't been decided yet. We plan to stay on GitHub for now.
