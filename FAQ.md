@@ -6,6 +6,9 @@ LabNex is an Android app designed for GitLab, enabling you to manage your projec
 ### Is it free and open-source?
 Yes, the source code is available <a href="https://github.com/labnex/LabNex" target="_blank" class="text-orange-500">here</a>. To support ongoing development, the Play Store version is paid, but you can download the app for free from F-Droid or as an APK.
 
+### Does LabNex support HTTP-only connections?
+**No**, LabNex exclusively supports HTTPS connections to GitLab instances, ensuring secure communication and data transfer.
+
 ### I want to try the latest build(APK) from main branch.
 Sure, you can download the source code and compile it on your system. If that's not the case, you can request an APK.
 
