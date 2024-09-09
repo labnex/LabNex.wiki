@@ -12,4 +12,6 @@ Welcome to the LabNex wiki!
 
 [FAQ](https://github.com/labnex/LabNex/wiki/FAQ)
 
+[Building](https://github.com/labnex/LabNex/wiki/Building)
+
 [Open source libraries](https://github.com/labnex/LabNex/wiki/Open-source-libraries)
