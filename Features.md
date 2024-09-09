@@ -1,0 +1,57 @@
+### *This list provides a glimpse into the features offered by LabNex, but it is not exhaustive. To fully experience and explore all the features of LabNex, it is recommended to install the application and explore the app.
+
+- Multiple accounts support
+- Login via token
+- Images support in file viewer
+- Source code highlight in file viewer
+- Merge requests list (open)
+- Themes (choose from settings)
+- Download files in file viewer
+- Merge a merge request
+- Diff view of commits and merge request files
+- File and directory browser
+- File viewer
+- Create new files
+- Projects list
+- Project overview
+- Groups list
+- View group projects
+- View group members
+- Create new project
+- Create new group
+- Profile view
+- Starred projects
+- Issues list
+- Issue notes
+- Comment on issues
+- Create new issue
+- Create label
+- Edit/delete labels
+- Milestones list
+- Branches list
+- Releases list
+- Markdown support
+- Emoji support
+- Biometric support
+- Multiple languages support
+- Project README.md in project overview
+- Group overview
+- Close and reopen an issue
+- Create new release
+- Copy issue URL to clipboard
+- Explore user, projects, groups and merge requests
+- Project commits
+- Delete branch after merge
+- Switch branches in project overview
+- Markdown support in file viewer
+- Create merge request
+- Syntax highlighting in code blocks
+- Single commit screen with diff view
+- Follow system theme
+- List wiki pages
+- Most visited projects
+- Code editor
+- Timeline view for issues and merge requests
+- Notes [App only]
+- Markdown preview for issue/mr descriptions
+- Themed icon for Android 13
