@@ -64,3 +64,9 @@
 - Emoji support
 - Markdown preview for issue, merge request descriptions
 - Code editor
+- Dynamic color theme for Android 12 and above
+- Set your own start/home screen
+- Project starrers
+- Filter issues (open and closed)
+- Filter merge requests (open, merged, and closed)
+- Remove all accounts from the app
