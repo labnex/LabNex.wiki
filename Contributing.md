@@ -25,6 +25,8 @@ Please provide as much detail and context as possible to explain the work submit
 4. Push your commits to your forked version.
 5. You can now create a PR using the web interface against **main** branch.
 
+**Note: Don't forget to run `./gradlew :app:spotlessApply` to format the code before creating the PR.**
+
 For more information, click [here](http://makeapullrequest.com/).
 
 **IMPORTANT:** By submitting PR, you agree to allow LabNex to license your work under the same license as that used by LabNex.
