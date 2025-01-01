@@ -36,4 +36,7 @@ LabNex uses the **Generate Pojo from JSON** plugin in Android Studio, which help
 Make sure to select **GSON** as the framework.  
 You can format the rest by referring to [this example](https://github.com/labnex/LabNex/blob/main/app/src/main/java/com/labnex/app/models/issues/Issues.java).
 
+### Translation strings
+To add new strings to the app, simply add them to the **en** strings file. The rest of the translations will be managed by Crowdin.
+
 **IMPORTANT:** By submitting PR, you agree to allow LabNex to license your work under the same license as that used by LabNex.
