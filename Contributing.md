@@ -25,8 +25,15 @@ Please provide as much detail and context as possible to explain the work submit
 4. Push your commits to your forked version.
 5. You can now create a PR using the web interface against **main** branch.
 
-**Note: Don't forget to run `./gradlew :app:spotlessApply` to format the code before creating the PR.**
+**Note: Don't forget to run `./gradlew :app:spotlessApply` to format the code before creating the PR or submitting commits.**
 
 For more information, click [here](http://makeapullrequest.com/).
+
+### Models
+
+LabNex uses the **Generate Pojo from JSON** plugin in Android Studio, which helps create models effortlessly. It is recommended to use this plugin by taking the output JSON from the API endpoint as a sample.  
+
+Make sure to select **GSON** as the framework.  
+You can format the rest by referring to [this example](https://github.com/labnex/LabNex/blob/main/app/src/main/java/com/labnex/app/models/issues/Issues.java).
 
 **IMPORTANT:** By submitting PR, you agree to allow LabNex to license your work under the same license as that used by LabNex.
