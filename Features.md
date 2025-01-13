@@ -70,3 +70,7 @@
 - Filter issues (open and closed)
 - Filter merge requests (open, merged, and closed)
 - Remove all accounts from the app
+- Star/unstar a project
+- Project forks
+- Copy project ID, URL, HTTPS clone URL and SSH URL
+- Approve merge request or revoke the approval
