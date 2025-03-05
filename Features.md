@@ -74,3 +74,7 @@
 - Project forks
 - Copy project ID, URL, HTTPS clone URL and SSH URL
 - Approve merge request or revoke the approval
+- Long press avatar on home screen to reload the home screen
+- Support for issue and merge request templates
+- Edit a file
+- Create a branch
