@@ -9,6 +9,9 @@ Yes, the source code is available <a href="https://github.com/labnex/LabNex" tar
 ### Does LabNex support HTTP-only connections?
 **No**, LabNex exclusively supports HTTPS connections to GitLab instances, ensuring secure communication and data transfer.
 
+### Does LabNex support self-signed certificates?
+**No**, LabNex does not support self-signed certificates for several reasons. The overhead of managing them is costly and not worthwhile. It is recommended to use a free Let's Encrypt certificate for your instance, even for local deployments. [Certificates for localhost](https://letsencrypt.org/docs/certificates-for-localhost/)
+
 ### I want to try the latest build(APK) from main branch.
 Sure, you can download the source code and compile it on your system. If that's not the case, you can request an APK.
 
