@@ -78,3 +78,10 @@
 - Support for issue and merge request templates
 - Edit a file
 - Create a branch
+- View all snippets
+- Create/view/delete a snippet
+- Delete a file
+- Create merge request for file creation/edit/deletion
+- View project tags
+- Create/delete a tag
+- Update instance token
