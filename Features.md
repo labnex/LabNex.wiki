@@ -85,3 +85,9 @@
 - View project tags
 - Create/delete a tag
 - Update instance token
+- Markdown alert support
+- Create project milestones
+- Import/export database
+- Project language statistics
+- Search project and user issues
+- Search project and user merge requests
