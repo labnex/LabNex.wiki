@@ -11,5 +11,4 @@ Here is the list of open-source libraries used by LabNex. A big thank you for cr
 - [stormpot](https://github.com/chrisvest/stormpot)
 - [photoview](https://github.com/Baseflow/PhotoView)
 - [apache.commons.io](https://commons.apache.org/proper/commons-io/)
-- [breadcrumbs](https://github.com/HamidrezaAmz/BreadcrumbsView)
 - all Google support libraries (fragment, material3, gson, lifecycle, navigation and more)
