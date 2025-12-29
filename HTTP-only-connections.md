@@ -32,30 +32,16 @@ This is the simplest approach, but it applies to all network traffic and permane
 # Option 2: Allow HTTP for a Specific GitLab Host
 This approach restricts HTTP to a single, hard-coded domain or IP address. It is safer than global HTTP but less flexible.
 
-## Create a network security config
-Create the file:  
+## Add a network security config for a domain
+Add the following to `app/src/main/res/xml/network_security_config.xml`:  
 ```
-app/src/main/res/xml/network_security_config.xml
-```
-With the following content:  
-```
-<?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
     <domain-config cleartextTrafficPermitted="true">
         <domain includeSubdomains="true">gitlab.internal</domain>
     </domain-config>
-</network-security-config>
+...
 ```
 Replace `gitlab.internal` with your GitLab hostname or IP address.
-
-## Reference it in the manifest
-In `AndroidManifest.xml`:  
-```
-<application
-    android:networkSecurityConfig="@xml/network_security_config"
-    android:usesCleartextTraffic="false"
-    ... >
-```
 
 ## Update SignInActivity to accept http connections
 https://github.com/labnex/LabNex/blob/main/app/src/main/java/com/labnex/app/activities/SignInActivity.java   
