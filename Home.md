@@ -14,4 +14,6 @@ Welcome to the LabNex wiki!
 
 [Building](https://github.com/labnex/LabNex/wiki/Building)
 
+[HTTP-only connections](https://github.com/labnex/LabNex/wiki/HTTP-only-connections)
+
 [Open source libraries](https://github.com/labnex/LabNex/wiki/Open-source-libraries)
