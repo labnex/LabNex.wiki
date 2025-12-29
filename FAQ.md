@@ -7,7 +7,7 @@ LabNex is an Android app designed for GitLab, enabling you to manage your projec
 Yes, the source code is available <a href="https://github.com/labnex/LabNex" target="_blank" class="text-orange-500">here</a>. To support ongoing development, the Play Store version is paid, but you can download the app for free from F-Droid or as an APK.
 
 ### Does LabNex support HTTP-only connections?
-**No**, LabNex exclusively supports HTTPS connections to GitLab instances, ensuring secure communication and data transfer.
+**No**, LabNex exclusively supports HTTPS connections to GitLab instances, ensuring secure communication and data transfer. If you want to build from source, see the [documentation](https://github.com/labnex/LabNex/wiki/HTTP%E2%80%90only-connections) to enable HTTP connections.
 
 ## Does LabNex support self-signed certificates?
 **Yes**, starting from version **7.0.0**, LabNex supports self-signed certificates.
