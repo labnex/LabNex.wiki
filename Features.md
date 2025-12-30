@@ -91,3 +91,13 @@
 - Project language statistics
 - Search project and user issues
 - Search project and user merge requests
+- Render markdown in issue and PR titles
+- File icons in the file browser
+- To-do list
+- Mark to-do list items as done
+- Custom URL scheme: `labnex://` (more in [README.md](https://github.com/labnex/LabNex/blob/main/README.md#add-a-custom-url-scheme))
+- Deep links with custom URLs for issues, merge requests, and projects
+- Subgroup listing (nested)
+- Projects for subgroups
+- Self-signed certificate support (more in [FAQ](https://github.com/labnex/LabNex/wiki/FAQ#does-labnex-support-self-signed-certificatesl))
+- Scoped label support for groups and projects
