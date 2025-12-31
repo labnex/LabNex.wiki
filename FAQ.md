@@ -15,7 +15,8 @@ Yes, the source code is available <a href="https://github.com/labnex/LabNex" tar
 1. Install the certificate on your Android device using [Google's official guide](https://support.google.com/pixelphone/answer/2844832?hl=en).
 2. LabNex will trust user-installed certificates.
 
-*Note: Menu wordings may vary across devices (e.g., "Credential store" instead of "Encryption & credentials").*
+*Note: Menu wordings may vary across devices (e.g., "Credential store" instead of "Encryption & credentials").*  
+[Pull Request](https://github.com/labnex/LabNex/pull/118)
 
 ## I want to try the latest build(APK) from main branch.
 Sure, you can download the source code and compile it on your system. If that's not the case, you can request an APK.
