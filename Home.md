@@ -17,3 +17,5 @@ Welcome to the LabNex wiki!
 [HTTP-only connections](https://github.com/labnex/LabNex/wiki/HTTP-only-connections)
 
 [Open source libraries](https://github.com/labnex/LabNex/wiki/Open-source-libraries)
+
+[Submissions via AI](https://github.com/labnex/LabNex/wiki/Submissions-via-AI)
