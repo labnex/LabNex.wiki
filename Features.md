@@ -1,6 +1,6 @@
 ### *This list provides a glimpse into the features offered by LabNex, but it is not exhaustive. To fully experience and explore all the features of LabNex, it is recommended to install the application and explore the app.
 
-- M3 design
+- M3 expressive design
 - Projects listing
 - Create new project
 - Project overview with README rendering
@@ -101,3 +101,29 @@
 - Projects for subgroups
 - Self-signed certificate support (more in [FAQ](https://github.com/labnex/LabNex/wiki/FAQ#does-labnex-support-self-signed-certificatesl))
 - Scoped label support for groups and projects
+- Group merge requests and issues
+- Choose group/namespace when creating a new project
+- React with emojis on issues, MRs, and comments
+- Filter issues with newly added filters such as "Assigned to me" and more
+- Edit a snippet and its files (update, add, remove)
+- Support for subgroups and new work item links in deep linking
+- Edit a group
+- Edit a milestone
+- Delete a milestone
+- Create a new release
+- Update a release
+- Delete a wiki page
+- Access level for project resources (who can do what based on GitLab permission levels)
+- Edit/update an issue
+- Fork a project
+- Update a merge request
+- Show MR count in project view
+- Mark all to-dos/notifications as done
+- Breadcrumb for directory navigation in the file browser
+- Create multiple files via a single commit
+- Upload any file type when creating files via commit
+- Create a merge request from a fork to an upstream project
+- Open issues, merge requests, profiles, and commits by references from issues, MRs, and comments
+- Mark MR as draft or ready
+- Lock/unlock issue/MR discussions
+- View all files of a merge request
